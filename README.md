@@ -15,136 +15,136 @@
 
 </div>
 
-> 💡 **Note:** Replace `YOUR_USERNAME` in the badge links above with your GitHub username.
+>  **Note:** Replace `YOUR_USERNAME` in the badge links above with your GitHub username.
 
 ---
 
-## 📑 Table of Contents
+##  Table of Contents
 
-- [📖 About This Repository](#-about-this-repository)
-- [🗺️ Learning Roadmap](#️-learning-roadmap)
-- [📂 Repository Structure](#-repository-structure)
-- [🎯 Learning Methodology](#-learning-methodology)
-- [🛠️ Technologies Used](#️-technologies-used)
-- [👥 Who Is This Repository For?](#-who-is-this-repository-for)
-- [🚀 Getting Started](#-getting-started)
-- [🔮 Future Goals](#-future-goals)
-- [🤝 Contributing](#-contributing)
-- [🌟 Final Words](#-final-words)
+- [ About This Repository](#-about-this-repository)
+- [ Learning Roadmap](#️-learning-roadmap)
+- [ Repository Structure](#-repository-structure)
+- [ Learning Methodology](#-learning-methodology)
+- [ Technologies Used](#️-technologies-used)
+- [ Who Is This Repository For?](#-who-is-this-repository-for)
+- [ Getting Started](#-getting-started)
+- [ Future Goals](#-future-goals)
+- [ Contributing](#-contributing)
+- [ Final Words](#-final-words)
 
 ---
 
-## 📖 About This Repository
+##  About This Repository
 
 **Python From Zero to Advanced** is a complete, structured Python programming course built for learners who want to master Python step by step — with no prior experience required.
 
 Python is one of the most popular programming languages in the world. It powers web development, automation, data science, artificial intelligence, and much more. This repository is designed to take you from writing your very first line of code to building real-world applications.
 
-### ✨ What makes this course different?
+###  What makes this course different?
 
-- 🌱 **Beginner-first** — no programming background needed.
-- 🪜 **Step-by-step progression** — each level builds on the previous one.
-- 💻 **Practice-driven** — you learn by writing code, not just reading.
-- 🧩 **Project-based** — apply your skills to practical, real-world projects.
-- 📚 **Clear and simple explanations** — complex ideas broken into easy pieces.
+- **Beginner-first** — no programming background needed.
+- **Step-by-step progression** — each level builds on the previous one.
+- **Practice-driven** — you learn by writing code, not just reading.
+- **Project-based** — apply your skills to practical, real-world projects.
+- **Clear and simple explanations** — complex ideas broken into easy pieces.
 
 ---
 
-## 🗺️ Learning Roadmap
+## Learning Roadmap
 
 The course is divided into **12 levels**. Follow them in order for the best results.
 
 | Level | Topic | Focus | Difficulty |
 |:-----:|-------|-------|:----------:|
-| **01** | Python Fundamentals | Setup, syntax, first programs | 🟢 Beginner |
-| **02** | Variables, Data Types & Operators | Storing and manipulating data | 🟢 Beginner |
-| **03** | Conditional Statements | Decision-making in code | 🟢 Beginner |
-| **04** | Loops | Repeating tasks efficiently | 🟢 Beginner |
-| **05** | Strings and Data Structures | Lists, tuples, sets, dictionaries | 🟡 Intermediate |
-| **06** | Functions and Modules | Reusable and organized code | 🟡 Intermediate |
-| **07** | File Handling | Reading and writing files | 🟡 Intermediate |
-| **08** | Exception Handling | Writing safe, reliable programs | 🟡 Intermediate |
-| **09** | Object-Oriented Programming | Classes, objects, inheritance | 🟠 Upper-Intermediate |
-| **10** | Advanced Python | Decorators, generators, and more | 🔴 Advanced |
-| **11** | Python Libraries | NumPy, Pandas, Matplotlib, Requests | 🔴 Advanced |
-| **12** | Practical Projects | Real-world applications | 🔴 Advanced |
+| **01** | Python Fundamentals | Setup, syntax, first programs |  Beginner |
+| **02** | Variables, Data Types & Operators | Storing and manipulating data |  Beginner |
+| **03** | Conditional Statements | Decision-making in code |  Beginner |
+| **04** | Loops | Repeating tasks efficiently |  Beginner |
+| **05** | Strings and Data Structures | Lists, tuples, sets, dictionaries |  Intermediate |
+| **06** | Functions and Modules | Reusable and organized code |  Intermediate |
+| **07** | File Handling | Reading and writing files |  Intermediate |
+| **08** | Exception Handling | Writing safe, reliable programs |  Intermediate |
+| **09** | Object-Oriented Programming | Classes, objects, inheritance |  Upper-Intermediate |
+| **10** | Advanced Python | Decorators, generators, and more |  Advanced |
+| **11** | Python Libraries | NumPy, Pandas, Matplotlib, Requests |  Advanced |
+| **12** | Practical Projects | Real-world applications |  Advanced |
 
 <details>
-<summary><b>📘 Click to expand detailed topics for each level</b></summary>
+<summary><b> Click to expand detailed topics for each level</b></summary>
 
 <br>
 
-#### 🟢 Level 01: Python Fundamentals
+#### Level 01: Python Fundamentals
 - What is Python and why learn it?
 - Installing Python and setting up your environment
 - Running your first program
 - Python syntax, comments, and indentation
 - Input and output (`input()` and `print()`)
 
-#### 🟢 Level 02: Variables, Data Types & Operators
+#### Level 02: Variables, Data Types & Operators
 - Variables and naming rules
 - Numbers, strings, booleans
 - Type conversion (casting)
 - Arithmetic, comparison, logical, and assignment operators
 
-#### 🟢 Level 03: Conditional Statements
+####  Level 03: Conditional Statements
 - `if`, `elif`, and `else`
 - Nested conditions
 - Logical conditions and comparisons
 - Ternary (conditional) expressions
 
-#### 🟢 Level 04: Loops
+####  Level 04: Loops
 - `for` and `while` loops
 - `break`, `continue`, and `pass`
 - Nested loops
 - Using `range()` and `enumerate()`
 
-#### 🟡 Level 05: Strings and Data Structures
+####  Level 05: Strings and Data Structures
 - String methods and formatting (f-strings)
 - Lists, tuples, sets, and dictionaries
 - Slicing and indexing
 - Comprehensions
 
-#### 🟡 Level 06: Functions and Modules
+####  Level 06: Functions and Modules
 - Defining and calling functions
 - Parameters, arguments, and return values
 - `*args`, `**kwargs`, and lambda functions
 - Importing and creating modules, using packages
 
-#### 🟡 Level 07: File Handling
+####  Level 07: File Handling
 - Opening, reading, and writing files
 - Working with text and CSV files
 - Context managers (`with` statement)
 - Working with JSON data
 
-#### 🟡 Level 08: Exception Handling
+####  Level 08: Exception Handling
 - `try`, `except`, `else`, and `finally`
 - Handling multiple exceptions
 - Raising exceptions
 - Creating custom exceptions
 
-#### 🟠 Level 09: Object-Oriented Programming
+####  Level 09: Object-Oriented Programming
 - Classes and objects
 - Constructors and instance attributes
 - Inheritance and polymorphism
 - Encapsulation and abstraction
 - Special (dunder) methods
 
-#### 🔴 Level 10: Advanced Python
+####  Level 10: Advanced Python
 - Iterators and generators
 - Decorators
 - Closures and scope
 - Virtual environments and `pip`
 - Type hints, regular expressions, and multithreading basics
 
-#### 🔴 Level 11: Python Libraries
+####  Level 11: Python Libraries
 - **NumPy** — numerical computing
 - **Pandas** — data analysis
 - **Matplotlib** — data visualization
 - **Requests** — working with APIs
 - Introduction to other useful libraries
 
-#### 🔴 Level 12: Practical Projects
+####  Level 12: Practical Projects
 - Beginner projects (calculator, number guessing game)
 - Intermediate projects (to-do app, expense tracker)
 - Advanced projects (data analysis, API-based apps, automation scripts)
@@ -157,45 +157,6 @@ The course is divided into **12 levels**. Follow them in order for the best resu
 
 > 📌 **Note:** This is a **suggested structure** showing how the repository will be organized as the course grows. Folders and files will be added progressively.
 
-```text
-Python-From-Zero-to-Advanced/
-│
-├── 📁 01_Python_Fundamentals/
-│   ├── 📁 theory/            # Concept explanations
-│   ├── 📁 examples/          # Practical code examples
-│   ├── 📁 exercises/         # Practice problems & challenges
-│   └── 📁 mini_project/      # Small project for this level
-│
-├── 📁 02_Variables_Data_Types_Operators/
-├── 📁 03_Conditional_Statements/
-├── 📁 04_Loops/
-├── 📁 05_Strings_and_Data_Structures/
-├── 📁 06_Functions_and_Modules/
-├── 📁 07_File_Handling/
-├── 📁 08_Exception_Handling/
-├── 📁 09_Object_Oriented_Programming/
-├── 📁 10_Advanced_Python/
-├── 📁 11_Python_Libraries/
-├── 📁 12_Practical_Projects/
-│
-├── 📁 resources/             # Cheat sheets, links, and references
-├── 📁 solutions/             # Exercise solutions
-│
-├── 📄 README.md
-├── 📄 LICENSE
-└── 📄 CONTRIBUTING.md
-```
-
-Each level folder follows the same internal layout, so you always know where to find what you need:
-
-| Folder | Purpose |
-|--------|---------|
-| 📘 `theory/` | Clear explanations of the concepts |
-| 💻 `examples/` | Runnable, commented code examples |
-| ✍️ `exercises/` | Practice questions and challenges |
-| 🧩 `mini_project/` | A small project to apply the level's skills |
-
----
 
 ## 🎯 Learning Methodology
 
@@ -209,11 +170,11 @@ Every topic in this course follows the same proven five-step approach:
 | 4️⃣ | **Mini Projects** | Combine multiple concepts into a small project. |
 | 5️⃣ | **Real-World Applications** | Learn where and how the concept is used in practice. |
 
-> 🧠 **Tip:** Don't just read the code — type it yourself, break it, fix it, and experiment. That is how real learning happens.
+>  **Tip:** Don't just read the code — type it yourself, break it, fix it, and experiment. That is how real learning happens.
 
 ---
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 <div align="center">
 
@@ -227,16 +188,16 @@ Every topic in this course follows the same proven five-step approach:
 
 | Tool | Purpose |
 |------|---------|
-| 🐍 **Python** | The core programming language used throughout the course |
-| 💻 **VS Code** | A powerful, beginner-friendly code editor |
-| 📓 **Jupyter Notebook** | Interactive notebooks for learning and experimenting |
-| 🔧 **Git & GitHub** | Version control and collaboration |
+|  **Python** | The core programming language used throughout the course |
+|  **VS Code** | A powerful, beginner-friendly code editor |
+|  **Jupyter Notebook** | Interactive notebooks for learning and experimenting |
+|  **Git & GitHub** | Version control and collaboration |
 
 ---
 
-## 👥 Who Is This Repository For?
+##  Who Is This Repository For?
 
-| 🎓 Audience | 💬 Why This Repository Helps |
+|  Audience |  Why This Repository Helps |
 |-------------|------------------------------|
 | **Absolute Beginners** | Start from zero with no prior coding experience. |
 | **University Students** | Strengthen programming fundamentals for coursework and exams. |
@@ -245,7 +206,7 @@ Every topic in this course follows the same proven five-step approach:
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 **1. Clone the repository**
 
@@ -280,7 +241,7 @@ Open the repository in **VS Code**, begin with **Level 01**, and work through th
 
 ---
 
-## 🔮 Future Goals
+##  Future Goals
 
 This repository is a living project. After the core Python course, it will gradually expand into more specialized areas:
 
@@ -296,16 +257,16 @@ This repository is a living project. After the core Python course, it will gradu
 
 ---
 
-## 🤝 Contributing
+##  Contributing
 
 Contributions are what make open-source communities great — and everyone is welcome, especially beginners! 💙
 
 **Ways you can help:**
 
-- 🐞 **Report issues** — found a bug, typo, or unclear explanation?
-- 💡 **Suggest improvements** — have ideas for new topics or better examples?
-- ✍️ **Add exercises or projects** — help other learners practice.
-- 📖 **Improve documentation** — make the content clearer and simpler.
+-  **Report issues** — found a bug, typo, or unclear explanation?
+-  **Suggest improvements** — have ideas for new topics or better examples?
+-  **Add exercises or projects** — help other learners practice.
+-  **Improve documentation** — make the content clearer and simpler.
 
 <details>
 <summary><b>🔧 How to contribute (step by step)</b></summary>
@@ -333,7 +294,7 @@ If you find this project helpful, please consider giving it a ⭐ — it helps o
 
 ---
 
-## 🌟 Final Words
+##  Final Words
 
 <div align="center">
 
